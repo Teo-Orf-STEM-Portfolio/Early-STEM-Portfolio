@@ -2,7 +2,7 @@
 * **The Engineering Concept:** Exploring pulley physics, tension distribution, and directional motor control.
 * **Teo's Programming Logic:** Teo designed and coded a timed motor-reversal script to simulate a continuous shuttle system. He programmed the smart-hub drive to spin clockwise, hold for a designated passenger pause interval, and then automatically reverse its electrical polarity to return the vehicle safely along the cable string.
 * **The Action:** Displays a functional cable car model moving smoothly along a suspended track line, showcasing structural stability and gear-hub torque control.
-* **Video Link:** [Click to view Teo-age6-cable-car-2026.mp4](./Teo-age6-cable-car-2026.mp4)
+* **Video Link:** [Click to view Teo-age7-cable-car-2026.mp4](./Teo-age7-cable-car-2026.mp4)
 
 ### 🎥 Video 2: High-Efficiency Mechanical Mill (2026)
 * **The Engineering Concept:** Rotational velocity transfer, vertical-to-horizontal axle manipulation, and gear tooth ratios.
